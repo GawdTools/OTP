@@ -1,7 +1,13 @@
 [
   {
-    "name": "Sample 1",
+    "name": "Sample TOTP",
     "type": "TOTP",
+    "code": "1234567890",
+    "icon": ""
+  },
+  {
+    "name": "Sample HOTP",
+    "type": "HOTP",
     "code": "1234567890",
     "icon": ""
   }
