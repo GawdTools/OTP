@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Sample 1",
+    "type": "TOTP",
+    "code": "1234567890",
+    "icon": ""
+  }
+]
